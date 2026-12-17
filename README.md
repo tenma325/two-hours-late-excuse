@@ -4,21 +4,21 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/tenma325/two-hours-late-excuse/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 [![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/tenma325/two-hours-late-excuse/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
-This repository holds my entry for the make.fun bounty [Two Hours Late, One Perfect Excuse](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3).
+Entry for the make.fun bounty [Two Hours Late, One Perfect Excuse](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3).
 
 **Entry:** Sorry, my alarm quit without notice, my train took its side, and I spent two hours negotiating with the only witness: my coffee.
 
-## Why this excuse
+## The design of the excuse
 
-Most late excuses fail because they invent one heroic emergency. This one instead stacks two small, believable betrayals — an alarm that quit without notice and a train that took the alarm's side — and then accounts for the full two hours honestly: they were spent negotiating with the only witness who stayed, the coffee. A boss reading it gets a complete timeline, no fake hospital visit, and a witness who cannot be cross-examined.
+A perfect excuse has to survive a boss reading it twice, so this one avoids the classic mistake of a single spectacular lie. Instead it stacks failures the reader has personally lived: an alarm that quit without notice, public transport that sided with the alarm, and a two-hour gap that is honestly filled rather than skipped. The negotiation with the coffee gives those hours a scene, and the coffee doubles as the only witness — one who was present for everything and can confirm nothing.
 
-## Timing is part of the joke
+## Why the apology comes first
 
-An excuse is also judged by when it arrives. Sent from the platform, this message reads as a field report from inside the disaster; sent after lunch, the same words read as a short story. The program therefore prints a small delivery note alongside the entry: send it while the coffee — the only witness — is still warm enough to testify.
+The first word is doing quiet work. A message that opens with its apology is read as a confession; one that opens with its reasons is read as a defence. Putting Sorry first buys the rest of the sentence a fair hearing, which is why the program treats the opening as a rule rather than a style choice.
 
-## How the line is checked
+## Checks before anything is written
 
-Before writing anything, the program verifies that the alarm quit without notice, that the train took its side, that the two hours are explicitly spent negotiating, and that the message closes on coffee as the only witness. It also counts the words and refuses to write a message that is not a single line under the bounty's 25-word limit.
+The program confirms the apology leads, the alarm quit without notice, the train took the alarm's side, the two hours were spent negotiating, and the closing witness is the coffee. It also enforces the format the bounty set: a single line, fewer than twenty-five words, ending in a full stop.
 
 ## Running it
 
@@ -26,7 +26,7 @@ Before writing anything, the program verifies that the alarm quit without notice
 python3 main.py
 ```
 
-Running the program writes the entry, followed by a newline, to `/output/entry.txt`, prints the same message to standard output, and adds the delivery note underneath.
+It writes the entry plus a trailing newline to `/output/entry.txt`, prints the message itself, and adds one piece of platform advice underneath.
 
 ## License
 
